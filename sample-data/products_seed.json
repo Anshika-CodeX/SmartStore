@@ -1,0 +1,1862 @@
+[
+  {
+    "sku": "BB-SB-001",
+    "name": "TechPro Navy Two-Piece Formal Suit",
+    "category": "Suits & Blazers",
+    "brand": "SmartStore",
+    "description": "SmartStore TechPro Navy Two-Piece Formal Suit \u2014 signature tailored D2C menswear in Navy.",
+    "price": 12995.0,
+    "mrp": 15995.0,
+    "image_url": "https://placehold.co/400x500/1e293b/f8fafc?text=BB-SB-001",
+    "stock": 97,
+    "reorder_level": 15,
+    "warehouse": "Gurugram-DC-01",
+    "variants": [
+      {
+        "variant_sku": "BB-SB-001-38-NAV",
+        "size": "38",
+        "color": "Navy",
+        "additional_price": 0.0
+      },
+      {
+        "variant_sku": "BB-SB-001-40-NAV",
+        "size": "40",
+        "color": "Navy",
+        "additional_price": 0.0
+      },
+      {
+        "variant_sku": "BB-SB-001-42-BLA",
+        "size": "42",
+        "color": "Black",
+        "additional_price": 0.0
+      }
+    ]
+  },
+  {
+    "sku": "BB-SB-002",
+    "name": "Regal Charcoal Slim-Fit Suit",
+    "category": "Suits & Blazers",
+    "brand": "SmartStore",
+    "description": "SmartStore Regal Charcoal Slim-Fit Suit \u2014 signature tailored D2C menswear in Charcoal.",
+    "price": 14995.0,
+    "mrp": 17995.0,
+    "image_url": "https://placehold.co/400x500/1e293b/f8fafc?text=BB-SB-002",
+    "stock": 110,
+    "reorder_level": 15,
+    "warehouse": "Gurugram-DC-01",
+    "variants": [
+      {
+        "variant_sku": "BB-SB-002-38-CHA",
+        "size": "38",
+        "color": "Charcoal",
+        "additional_price": 0.0
+      },
+      {
+        "variant_sku": "BB-SB-002-40-CHA",
+        "size": "40",
+        "color": "Charcoal",
+        "additional_price": 0.0
+      },
+      {
+        "variant_sku": "BB-SB-002-42-BLA",
+        "size": "42",
+        "color": "Black",
+        "additional_price": 0.0
+      }
+    ]
+  },
+  {
+    "sku": "BB-SB-003",
+    "name": "Midnight Black Bandhgala Blazer",
+    "category": "Suits & Blazers",
+    "brand": "SmartStore",
+    "description": "SmartStore Midnight Black Bandhgala Blazer \u2014 signature tailored D2C menswear in Black.",
+    "price": 9995.0,
+    "mrp": 11995.0,
+    "image_url": "https://placehold.co/400x500/1e293b/f8fafc?text=BB-SB-003",
+    "stock": 44,
+    "reorder_level": 15,
+    "warehouse": "Bengaluru-DC-03",
+    "variants": [
+      {
+        "variant_sku": "BB-SB-003-38-BLA",
+        "size": "38",
+        "color": "Black",
+        "additional_price": 0.0
+      },
+      {
+        "variant_sku": "BB-SB-003-40-BLA",
+        "size": "40",
+        "color": "Black",
+        "additional_price": 0.0
+      },
+      {
+        "variant_sku": "BB-SB-003-42-NAV",
+        "size": "42",
+        "color": "Navy",
+        "additional_price": 0.0
+      }
+    ]
+  },
+  {
+    "sku": "BB-SB-004",
+    "name": "Oxford Grey Textured Single-Breasted Blazer",
+    "category": "Suits & Blazers",
+    "brand": "SmartStore",
+    "description": "SmartStore Oxford Grey Textured Single-Breasted Blazer \u2014 signature tailored D2C menswear in Khaki.",
+    "price": 8495.0,
+    "mrp": 9995.0,
+    "image_url": "https://placehold.co/400x500/1e293b/f8fafc?text=BB-SB-004",
+    "stock": 29,
+    "reorder_level": 15,
+    "warehouse": "Gurugram-DC-01",
+    "variants": [
+      {
+        "variant_sku": "BB-SB-004-38-KHA",
+        "size": "38",
+        "color": "Khaki",
+        "additional_price": 0.0
+      },
+      {
+        "variant_sku": "BB-SB-004-40-KHA",
+        "size": "40",
+        "color": "Khaki",
+        "additional_price": 0.0
+      },
+      {
+        "variant_sku": "BB-SB-004-42-BLA",
+        "size": "42",
+        "color": "Black",
+        "additional_price": 0.0
+      }
+    ]
+  },
+  {
+    "sku": "BB-SB-005",
+    "name": "Royal Indigo Linen Summer Blazer",
+    "category": "Suits & Blazers",
+    "brand": "SmartStore",
+    "description": "SmartStore Royal Indigo Linen Summer Blazer \u2014 signature tailored D2C menswear in White.",
+    "price": 7995.0,
+    "mrp": 9495.0,
+    "image_url": "https://placehold.co/400x500/1e293b/f8fafc?text=BB-SB-005",
+    "stock": 91,
+    "reorder_level": 15,
+    "warehouse": "Gurugram-DC-01",
+    "variants": [
+      {
+        "variant_sku": "BB-SB-005-38-WHI",
+        "size": "38",
+        "color": "White",
+        "additional_price": 0.0
+      },
+      {
+        "variant_sku": "BB-SB-005-40-WHI",
+        "size": "40",
+        "color": "White",
+        "additional_price": 0.0
+      },
+      {
+        "variant_sku": "BB-SB-005-42-BLA",
+        "size": "42",
+        "color": "Black",
+        "additional_price": 0.0
+      }
+    ]
+  },
+  {
+    "sku": "BB-SB-006",
+    "name": "Classic Camel Herringbone Wool Blazer",
+    "category": "Suits & Blazers",
+    "brand": "SmartStore",
+    "description": "SmartStore Classic Camel Herringbone Wool Blazer \u2014 signature tailored D2C menswear in Navy.",
+    "price": 10995.0,
+    "mrp": 12995.0,
+    "image_url": "https://placehold.co/400x500/1e293b/f8fafc?text=BB-SB-006",
+    "stock": 19,
+    "reorder_level": 15,
+    "warehouse": "Gurugram-DC-01",
+    "variants": [
+      {
+        "variant_sku": "BB-SB-006-38-NAV",
+        "size": "38",
+        "color": "Navy",
+        "additional_price": 0.0
+      },
+      {
+        "variant_sku": "BB-SB-006-40-NAV",
+        "size": "40",
+        "color": "Navy",
+        "additional_price": 0.0
+      },
+      {
+        "variant_sku": "BB-SB-006-42-BLA",
+        "size": "42",
+        "color": "Black",
+        "additional_price": 0.0
+      }
+    ]
+  },
+  {
+    "sku": "BB-SB-007",
+    "name": "Jet Black Tuxedo Velvet-Lapel Suit",
+    "category": "Suits & Blazers",
+    "brand": "SmartStore",
+    "description": "SmartStore Jet Black Tuxedo Velvet-Lapel Suit \u2014 signature tailored D2C menswear in Black.",
+    "price": 16995.0,
+    "mrp": 19995.0,
+    "image_url": "https://placehold.co/400x500/1e293b/f8fafc?text=BB-SB-007",
+    "stock": 5,
+    "reorder_level": 15,
+    "warehouse": "Bengaluru-DC-03",
+    "variants": [
+      {
+        "variant_sku": "BB-SB-007-38-BLA",
+        "size": "38",
+        "color": "Black",
+        "additional_price": 0.0
+      },
+      {
+        "variant_sku": "BB-SB-007-40-BLA",
+        "size": "40",
+        "color": "Black",
+        "additional_price": 0.0
+      },
+      {
+        "variant_sku": "BB-SB-007-42-NAV",
+        "size": "42",
+        "color": "Navy",
+        "additional_price": 0.0
+      }
+    ]
+  },
+  {
+    "sku": "BB-SB-008",
+    "name": "Slate Blue Checked Three-Piece Suit",
+    "category": "Suits & Blazers",
+    "brand": "SmartStore",
+    "description": "SmartStore Slate Blue Checked Three-Piece Suit \u2014 signature tailored D2C menswear in Khaki.",
+    "price": 15495.0,
+    "mrp": 18495.0,
+    "image_url": "https://placehold.co/400x500/1e293b/f8fafc?text=BB-SB-008",
+    "stock": 19,
+    "reorder_level": 15,
+    "warehouse": "Gurugram-DC-01",
+    "variants": [
+      {
+        "variant_sku": "BB-SB-008-38-KHA",
+        "size": "38",
+        "color": "Khaki",
+        "additional_price": 0.0
+      },
+      {
+        "variant_sku": "BB-SB-008-40-KHA",
+        "size": "40",
+        "color": "Khaki",
+        "additional_price": 0.0
+      },
+      {
+        "variant_sku": "BB-SB-008-42-BLA",
+        "size": "42",
+        "color": "Black",
+        "additional_price": 0.0
+      }
+    ]
+  },
+  {
+    "sku": "BB-SB-009",
+    "name": "Olive Khaki Smart Casual Linen Blazer",
+    "category": "Suits & Blazers",
+    "brand": "SmartStore",
+    "description": "SmartStore Olive Khaki Smart Casual Linen Blazer \u2014 signature tailored D2C menswear in Khaki.",
+    "price": 7495.0,
+    "mrp": 8995.0,
+    "image_url": "https://placehold.co/400x500/1e293b/f8fafc?text=BB-SB-009",
+    "stock": 107,
+    "reorder_level": 15,
+    "warehouse": "Mumbai-DC-02",
+    "variants": [
+      {
+        "variant_sku": "BB-SB-009-38-KHA",
+        "size": "38",
+        "color": "Khaki",
+        "additional_price": 0.0
+      },
+      {
+        "variant_sku": "BB-SB-009-40-KHA",
+        "size": "40",
+        "color": "Khaki",
+        "additional_price": 0.0
+      },
+      {
+        "variant_sku": "BB-SB-009-42-BLA",
+        "size": "42",
+        "color": "Black",
+        "additional_price": 0.0
+      }
+    ]
+  },
+  {
+    "sku": "BB-SB-010",
+    "name": "Burgundy Wine Evening Party Blazer",
+    "category": "Suits & Blazers",
+    "brand": "SmartStore",
+    "description": "SmartStore Burgundy Wine Evening Party Blazer \u2014 signature tailored D2C menswear in Burgundy.",
+    "price": 9495.0,
+    "mrp": 11495.0,
+    "image_url": "https://placehold.co/400x500/1e293b/f8fafc?text=BB-SB-010",
+    "stock": 44,
+    "reorder_level": 15,
+    "warehouse": "Bengaluru-DC-03",
+    "variants": [
+      {
+        "variant_sku": "BB-SB-010-38-BUR",
+        "size": "38",
+        "color": "Burgundy",
+        "additional_price": 0.0
+      },
+      {
+        "variant_sku": "BB-SB-010-40-BUR",
+        "size": "40",
+        "color": "Burgundy",
+        "additional_price": 0.0
+      },
+      {
+        "variant_sku": "BB-SB-010-42-BLA",
+        "size": "42",
+        "color": "Black",
+        "additional_price": 0.0
+      }
+    ]
+  },
+  {
+    "sku": "BB-FS-011",
+    "name": "Crisp White Egyptian Cotton Formal Shirt",
+    "category": "Formal Shirts",
+    "brand": "SmartStore",
+    "description": "SmartStore Crisp White Egyptian Cotton Formal Shirt \u2014 signature tailored D2C menswear in White.",
+    "price": 2495.0,
+    "mrp": 2995.0,
+    "image_url": "https://placehold.co/400x500/1e293b/f8fafc?text=BB-FS-011",
+    "stock": 51,
+    "reorder_level": 15,
+    "warehouse": "Gurugram-DC-01",
+    "variants": [
+      {
+        "variant_sku": "BB-FS-011-39-WHI",
+        "size": "39",
+        "color": "White",
+        "additional_price": 0.0
+      },
+      {
+        "variant_sku": "BB-FS-011-40-WHI",
+        "size": "40",
+        "color": "White",
+        "additional_price": 0.0
+      },
+      {
+        "variant_sku": "BB-FS-011-42-BLA",
+        "size": "42",
+        "color": "Black",
+        "additional_price": 0.0
+      }
+    ]
+  },
+  {
+    "sku": "BB-FS-012",
+    "name": "Sky Blue Twill Wrinkle-Free Shirt",
+    "category": "Formal Shirts",
+    "brand": "SmartStore",
+    "description": "SmartStore Sky Blue Twill Wrinkle-Free Shirt \u2014 signature tailored D2C menswear in Sky Blue.",
+    "price": 2295.0,
+    "mrp": 2695.0,
+    "image_url": "https://placehold.co/400x500/1e293b/f8fafc?text=BB-FS-012",
+    "stock": 105,
+    "reorder_level": 15,
+    "warehouse": "Mumbai-DC-02",
+    "variants": [
+      {
+        "variant_sku": "BB-FS-012-39-SKY",
+        "size": "39",
+        "color": "Sky Blue",
+        "additional_price": 0.0
+      },
+      {
+        "variant_sku": "BB-FS-012-40-SKY",
+        "size": "40",
+        "color": "Sky Blue",
+        "additional_price": 0.0
+      },
+      {
+        "variant_sku": "BB-FS-012-42-BLA",
+        "size": "42",
+        "color": "Black",
+        "additional_price": 0.0
+      }
+    ]
+  },
+  {
+    "sku": "BB-FS-013",
+    "name": "Powder Pink Oxford Slim-Fit Shirt",
+    "category": "Formal Shirts",
+    "brand": "SmartStore",
+    "description": "SmartStore Powder Pink Oxford Slim-Fit Shirt \u2014 signature tailored D2C menswear in Black.",
+    "price": 2395.0,
+    "mrp": 2795.0,
+    "image_url": "https://placehold.co/400x500/1e293b/f8fafc?text=BB-FS-013",
+    "stock": 51,
+    "reorder_level": 15,
+    "warehouse": "Gurugram-DC-01",
+    "variants": [
+      {
+        "variant_sku": "BB-FS-013-39-BLA",
+        "size": "39",
+        "color": "Black",
+        "additional_price": 0.0
+      },
+      {
+        "variant_sku": "BB-FS-013-40-BLA",
+        "size": "40",
+        "color": "Black",
+        "additional_price": 0.0
+      },
+      {
+        "variant_sku": "BB-FS-013-42-NAV",
+        "size": "42",
+        "color": "Navy",
+        "additional_price": 0.0
+      }
+    ]
+  },
+  {
+    "sku": "BB-FS-014",
+    "name": "Navy Micro-Print Dobby Formal Shirt",
+    "category": "Formal Shirts",
+    "brand": "SmartStore",
+    "description": "SmartStore Navy Micro-Print Dobby Formal Shirt \u2014 signature tailored D2C menswear in Navy.",
+    "price": 2595.0,
+    "mrp": 2995.0,
+    "image_url": "https://placehold.co/400x500/1e293b/f8fafc?text=BB-FS-014",
+    "stock": 7,
+    "reorder_level": 15,
+    "warehouse": "Gurugram-DC-01",
+    "variants": [
+      {
+        "variant_sku": "BB-FS-014-39-NAV",
+        "size": "39",
+        "color": "Navy",
+        "additional_price": 0.0
+      },
+      {
+        "variant_sku": "BB-FS-014-40-NAV",
+        "size": "40",
+        "color": "Navy",
+        "additional_price": 0.0
+      },
+      {
+        "variant_sku": "BB-FS-014-42-BLA",
+        "size": "42",
+        "color": "Black",
+        "additional_price": 0.0
+      }
+    ]
+  },
+  {
+    "sku": "BB-FS-015",
+    "name": "Lavender Striped Executive Shirt",
+    "category": "Formal Shirts",
+    "brand": "SmartStore",
+    "description": "SmartStore Lavender Striped Executive Shirt \u2014 signature tailored D2C menswear in Navy.",
+    "price": 2495.0,
+    "mrp": 2895.0,
+    "image_url": "https://placehold.co/400x500/1e293b/f8fafc?text=BB-FS-015",
+    "stock": 64,
+    "reorder_level": 15,
+    "warehouse": "Mumbai-DC-02",
+    "variants": [
+      {
+        "variant_sku": "BB-FS-015-39-NAV",
+        "size": "39",
+        "color": "Navy",
+        "additional_price": 0.0
+      },
+      {
+        "variant_sku": "BB-FS-015-40-NAV",
+        "size": "40",
+        "color": "Navy",
+        "additional_price": 0.0
+      },
+      {
+        "variant_sku": "BB-FS-015-42-BLA",
+        "size": "42",
+        "color": "Black",
+        "additional_price": 0.0
+      }
+    ]
+  },
+  {
+    "sku": "BB-FS-016",
+    "name": "Charcoal Satin Stretch Evening Shirt",
+    "category": "Formal Shirts",
+    "brand": "SmartStore",
+    "description": "SmartStore Charcoal Satin Stretch Evening Shirt \u2014 signature tailored D2C menswear in Charcoal.",
+    "price": 2795.0,
+    "mrp": 3295.0,
+    "image_url": "https://placehold.co/400x500/1e293b/f8fafc?text=BB-FS-016",
+    "stock": 60,
+    "reorder_level": 15,
+    "warehouse": "Mumbai-DC-02",
+    "variants": [
+      {
+        "variant_sku": "BB-FS-016-39-CHA",
+        "size": "39",
+        "color": "Charcoal",
+        "additional_price": 0.0
+      },
+      {
+        "variant_sku": "BB-FS-016-40-CHA",
+        "size": "40",
+        "color": "Charcoal",
+        "additional_price": 0.0
+      },
+      {
+        "variant_sku": "BB-FS-016-42-BLA",
+        "size": "42",
+        "color": "Black",
+        "additional_price": 0.0
+      }
+    ]
+  },
+  {
+    "sku": "BB-FS-017",
+    "name": "Ice Mint Linen-Blend Mandarin Shirt",
+    "category": "Formal Shirts",
+    "brand": "SmartStore",
+    "description": "SmartStore Ice Mint Linen-Blend Mandarin Shirt \u2014 signature tailored D2C menswear in White.",
+    "price": 2695.0,
+    "mrp": 3195.0,
+    "image_url": "https://placehold.co/400x500/1e293b/f8fafc?text=BB-FS-017",
+    "stock": 21,
+    "reorder_level": 15,
+    "warehouse": "Bengaluru-DC-03",
+    "variants": [
+      {
+        "variant_sku": "BB-FS-017-39-WHI",
+        "size": "39",
+        "color": "White",
+        "additional_price": 0.0
+      },
+      {
+        "variant_sku": "BB-FS-017-40-WHI",
+        "size": "40",
+        "color": "White",
+        "additional_price": 0.0
+      },
+      {
+        "variant_sku": "BB-FS-017-42-BLA",
+        "size": "42",
+        "color": "Black",
+        "additional_price": 0.0
+      }
+    ]
+  },
+  {
+    "sku": "BB-FS-018",
+    "name": "Burgundy Solid Stretch Formal Shirt",
+    "category": "Formal Shirts",
+    "brand": "SmartStore",
+    "description": "SmartStore Burgundy Solid Stretch Formal Shirt \u2014 signature tailored D2C menswear in Burgundy.",
+    "price": 2395.0,
+    "mrp": 2795.0,
+    "image_url": "https://placehold.co/400x500/1e293b/f8fafc?text=BB-FS-018",
+    "stock": 31,
+    "reorder_level": 15,
+    "warehouse": "Gurugram-DC-01",
+    "variants": [
+      {
+        "variant_sku": "BB-FS-018-39-BUR",
+        "size": "39",
+        "color": "Burgundy",
+        "additional_price": 0.0
+      },
+      {
+        "variant_sku": "BB-FS-018-40-BUR",
+        "size": "40",
+        "color": "Burgundy",
+        "additional_price": 0.0
+      },
+      {
+        "variant_sku": "BB-FS-018-42-BLA",
+        "size": "42",
+        "color": "Black",
+        "additional_price": 0.0
+      }
+    ]
+  },
+  {
+    "sku": "BB-FS-019",
+    "name": "Classic Ivory Herringbone Dress Shirt",
+    "category": "Formal Shirts",
+    "brand": "SmartStore",
+    "description": "SmartStore Classic Ivory Herringbone Dress Shirt \u2014 signature tailored D2C menswear in Ivory.",
+    "price": 2895.0,
+    "mrp": 3495.0,
+    "image_url": "https://placehold.co/400x500/1e293b/f8fafc?text=BB-FS-019",
+    "stock": 86,
+    "reorder_level": 15,
+    "warehouse": "Bengaluru-DC-03",
+    "variants": [
+      {
+        "variant_sku": "BB-FS-019-39-IVO",
+        "size": "39",
+        "color": "Ivory",
+        "additional_price": 0.0
+      },
+      {
+        "variant_sku": "BB-FS-019-40-IVO",
+        "size": "40",
+        "color": "Ivory",
+        "additional_price": 0.0
+      },
+      {
+        "variant_sku": "BB-FS-019-42-BLA",
+        "size": "42",
+        "color": "Black",
+        "additional_price": 0.0
+      }
+    ]
+  },
+  {
+    "sku": "BB-FS-020",
+    "name": "Steel Blue Checked Poplin Formal Shirt",
+    "category": "Formal Shirts",
+    "brand": "SmartStore",
+    "description": "SmartStore Steel Blue Checked Poplin Formal Shirt \u2014 signature tailored D2C menswear in Charcoal.",
+    "price": 2295.0,
+    "mrp": 2695.0,
+    "image_url": "https://placehold.co/400x500/1e293b/f8fafc?text=BB-FS-020",
+    "stock": 95,
+    "reorder_level": 15,
+    "warehouse": "Bengaluru-DC-03",
+    "variants": [
+      {
+        "variant_sku": "BB-FS-020-39-CHA",
+        "size": "39",
+        "color": "Charcoal",
+        "additional_price": 0.0
+      },
+      {
+        "variant_sku": "BB-FS-020-40-CHA",
+        "size": "40",
+        "color": "Charcoal",
+        "additional_price": 0.0
+      },
+      {
+        "variant_sku": "BB-FS-020-42-BLA",
+        "size": "42",
+        "color": "Black",
+        "additional_price": 0.0
+      }
+    ]
+  },
+  {
+    "sku": "BB-FS-021",
+    "name": "Black Super-Slim Stretch Party Shirt",
+    "category": "Formal Shirts",
+    "brand": "SmartStore",
+    "description": "SmartStore Black Super-Slim Stretch Party Shirt \u2014 signature tailored D2C menswear in Black.",
+    "price": 2595.0,
+    "mrp": 2995.0,
+    "image_url": "https://placehold.co/400x500/1e293b/f8fafc?text=BB-FS-021",
+    "stock": 5,
+    "reorder_level": 15,
+    "warehouse": "Gurugram-DC-01",
+    "variants": [
+      {
+        "variant_sku": "BB-FS-021-39-BLA",
+        "size": "39",
+        "color": "Black",
+        "additional_price": 0.0
+      },
+      {
+        "variant_sku": "BB-FS-021-40-BLA",
+        "size": "40",
+        "color": "Black",
+        "additional_price": 0.0
+      },
+      {
+        "variant_sku": "BB-FS-021-42-NAV",
+        "size": "42",
+        "color": "Navy",
+        "additional_price": 0.0
+      }
+    ]
+  },
+  {
+    "sku": "BB-FS-022",
+    "name": "Peach Micro-Dot Cotton Formal Shirt",
+    "category": "Formal Shirts",
+    "brand": "SmartStore",
+    "description": "SmartStore Peach Micro-Dot Cotton Formal Shirt \u2014 signature tailored D2C menswear in Black.",
+    "price": 2195.0,
+    "mrp": 2595.0,
+    "image_url": "https://placehold.co/400x500/1e293b/f8fafc?text=BB-FS-022",
+    "stock": 100,
+    "reorder_level": 15,
+    "warehouse": "Mumbai-DC-02",
+    "variants": [
+      {
+        "variant_sku": "BB-FS-022-39-BLA",
+        "size": "39",
+        "color": "Black",
+        "additional_price": 0.0
+      },
+      {
+        "variant_sku": "BB-FS-022-40-BLA",
+        "size": "40",
+        "color": "Black",
+        "additional_price": 0.0
+      },
+      {
+        "variant_sku": "BB-FS-022-42-NAV",
+        "size": "42",
+        "color": "Navy",
+        "additional_price": 0.0
+      }
+    ]
+  },
+  {
+    "sku": "BB-TC-023",
+    "name": "TechPro Khaki 4-Way Stretch Chinos",
+    "category": "Trousers & Chinos",
+    "brand": "SmartStore",
+    "description": "SmartStore TechPro Khaki 4-Way Stretch Chinos \u2014 signature tailored D2C menswear in Khaki.",
+    "price": 2795.0,
+    "mrp": 3295.0,
+    "image_url": "https://placehold.co/400x500/1e293b/f8fafc?text=BB-TC-023",
+    "stock": 26,
+    "reorder_level": 15,
+    "warehouse": "Gurugram-DC-01",
+    "variants": [
+      {
+        "variant_sku": "BB-TC-023-30-KHA",
+        "size": "30",
+        "color": "Khaki",
+        "additional_price": 0.0
+      },
+      {
+        "variant_sku": "BB-TC-023-32-KHA",
+        "size": "32",
+        "color": "Khaki",
+        "additional_price": 0.0
+      },
+      {
+        "variant_sku": "BB-TC-023-34-BLA",
+        "size": "34",
+        "color": "Black",
+        "additional_price": 0.0
+      }
+    ]
+  },
+  {
+    "sku": "BB-TC-024",
+    "name": "Jet Black Slim-Fit Formal Trousers",
+    "category": "Trousers & Chinos",
+    "brand": "SmartStore",
+    "description": "SmartStore Jet Black Slim-Fit Formal Trousers \u2014 signature tailored D2C menswear in Black.",
+    "price": 2995.0,
+    "mrp": 3595.0,
+    "image_url": "https://placehold.co/400x500/1e293b/f8fafc?text=BB-TC-024",
+    "stock": 64,
+    "reorder_level": 15,
+    "warehouse": "Mumbai-DC-02",
+    "variants": [
+      {
+        "variant_sku": "BB-TC-024-30-BLA",
+        "size": "30",
+        "color": "Black",
+        "additional_price": 0.0
+      },
+      {
+        "variant_sku": "BB-TC-024-32-BLA",
+        "size": "32",
+        "color": "Black",
+        "additional_price": 0.0
+      },
+      {
+        "variant_sku": "BB-TC-024-34-NAV",
+        "size": "34",
+        "color": "Navy",
+        "additional_price": 0.0
+      }
+    ]
+  },
+  {
+    "sku": "BB-TC-025",
+    "name": "Navy Textured Pleated Dress Trousers",
+    "category": "Trousers & Chinos",
+    "brand": "SmartStore",
+    "description": "SmartStore Navy Textured Pleated Dress Trousers \u2014 signature tailored D2C menswear in Navy.",
+    "price": 3195.0,
+    "mrp": 3795.0,
+    "image_url": "https://placehold.co/400x500/1e293b/f8fafc?text=BB-TC-025",
+    "stock": 97,
+    "reorder_level": 15,
+    "warehouse": "Gurugram-DC-01",
+    "variants": [
+      {
+        "variant_sku": "BB-TC-025-30-NAV",
+        "size": "30",
+        "color": "Navy",
+        "additional_price": 0.0
+      },
+      {
+        "variant_sku": "BB-TC-025-32-NAV",
+        "size": "32",
+        "color": "Navy",
+        "additional_price": 0.0
+      },
+      {
+        "variant_sku": "BB-TC-025-34-BLA",
+        "size": "34",
+        "color": "Black",
+        "additional_price": 0.0
+      }
+    ]
+  },
+  {
+    "sku": "BB-TC-026",
+    "name": "Charcoal Grey Wool-Blend Formal Pants",
+    "category": "Trousers & Chinos",
+    "brand": "SmartStore",
+    "description": "SmartStore Charcoal Grey Wool-Blend Formal Pants \u2014 signature tailored D2C menswear in Charcoal.",
+    "price": 3495.0,
+    "mrp": 4195.0,
+    "image_url": "https://placehold.co/400x500/1e293b/f8fafc?text=BB-TC-026",
+    "stock": 63,
+    "reorder_level": 15,
+    "warehouse": "Gurugram-DC-01",
+    "variants": [
+      {
+        "variant_sku": "BB-TC-026-30-CHA",
+        "size": "30",
+        "color": "Charcoal",
+        "additional_price": 0.0
+      },
+      {
+        "variant_sku": "BB-TC-026-32-CHA",
+        "size": "32",
+        "color": "Charcoal",
+        "additional_price": 0.0
+      },
+      {
+        "variant_sku": "BB-TC-026-34-BLA",
+        "size": "34",
+        "color": "Black",
+        "additional_price": 0.0
+      }
+    ]
+  },
+  {
+    "sku": "BB-TC-027",
+    "name": "Stone Beige Tapered Cotton Chinos",
+    "category": "Trousers & Chinos",
+    "brand": "SmartStore",
+    "description": "SmartStore Stone Beige Tapered Cotton Chinos \u2014 signature tailored D2C menswear in Charcoal.",
+    "price": 2595.0,
+    "mrp": 2995.0,
+    "image_url": "https://placehold.co/400x500/1e293b/f8fafc?text=BB-TC-027",
+    "stock": 101,
+    "reorder_level": 15,
+    "warehouse": "Bengaluru-DC-03",
+    "variants": [
+      {
+        "variant_sku": "BB-TC-027-30-CHA",
+        "size": "30",
+        "color": "Charcoal",
+        "additional_price": 0.0
+      },
+      {
+        "variant_sku": "BB-TC-027-32-CHA",
+        "size": "32",
+        "color": "Charcoal",
+        "additional_price": 0.0
+      },
+      {
+        "variant_sku": "BB-TC-027-34-BLA",
+        "size": "34",
+        "color": "Black",
+        "additional_price": 0.0
+      }
+    ]
+  },
+  {
+    "sku": "BB-TC-028",
+    "name": "Olive Green Smart Casual Chinos",
+    "category": "Trousers & Chinos",
+    "brand": "SmartStore",
+    "description": "SmartStore Olive Green Smart Casual Chinos \u2014 signature tailored D2C menswear in Olive.",
+    "price": 2695.0,
+    "mrp": 3195.0,
+    "image_url": "https://placehold.co/400x500/1e293b/f8fafc?text=BB-TC-028",
+    "stock": 3,
+    "reorder_level": 15,
+    "warehouse": "Bengaluru-DC-03",
+    "variants": [
+      {
+        "variant_sku": "BB-TC-028-30-OLI",
+        "size": "30",
+        "color": "Olive",
+        "additional_price": 0.0
+      },
+      {
+        "variant_sku": "BB-TC-028-32-OLI",
+        "size": "32",
+        "color": "Olive",
+        "additional_price": 0.0
+      },
+      {
+        "variant_sku": "BB-TC-028-34-BLA",
+        "size": "34",
+        "color": "Black",
+        "additional_price": 0.0
+      }
+    ]
+  },
+  {
+    "sku": "BB-TC-029",
+    "name": "Espresso Brown Slim-Fit Trousers",
+    "category": "Trousers & Chinos",
+    "brand": "SmartStore",
+    "description": "SmartStore Espresso Brown Slim-Fit Trousers \u2014 signature tailored D2C menswear in Brown.",
+    "price": 2895.0,
+    "mrp": 3495.0,
+    "image_url": "https://placehold.co/400x500/1e293b/f8fafc?text=BB-TC-029",
+    "stock": 37,
+    "reorder_level": 15,
+    "warehouse": "Bengaluru-DC-03",
+    "variants": [
+      {
+        "variant_sku": "BB-TC-029-30-BRO",
+        "size": "30",
+        "color": "Brown",
+        "additional_price": 0.0
+      },
+      {
+        "variant_sku": "BB-TC-029-32-BRO",
+        "size": "32",
+        "color": "Brown",
+        "additional_price": 0.0
+      },
+      {
+        "variant_sku": "BB-TC-029-34-BLA",
+        "size": "34",
+        "color": "Black",
+        "additional_price": 0.0
+      }
+    ]
+  },
+  {
+    "sku": "BB-TC-030",
+    "name": "Light Grey Melange Tech Trousers",
+    "category": "Trousers & Chinos",
+    "brand": "SmartStore",
+    "description": "SmartStore Light Grey Melange Tech Trousers \u2014 signature tailored D2C menswear in Black.",
+    "price": 3095.0,
+    "mrp": 3695.0,
+    "image_url": "https://placehold.co/400x500/1e293b/f8fafc?text=BB-TC-030",
+    "stock": 47,
+    "reorder_level": 15,
+    "warehouse": "Mumbai-DC-02",
+    "variants": [
+      {
+        "variant_sku": "BB-TC-030-30-BLA",
+        "size": "30",
+        "color": "Black",
+        "additional_price": 0.0
+      },
+      {
+        "variant_sku": "BB-TC-030-32-BLA",
+        "size": "32",
+        "color": "Black",
+        "additional_price": 0.0
+      },
+      {
+        "variant_sku": "BB-TC-030-34-NAV",
+        "size": "34",
+        "color": "Navy",
+        "additional_price": 0.0
+      }
+    ]
+  },
+  {
+    "sku": "BB-TC-031",
+    "name": "Midnight Blue Ankle-Length Chinos",
+    "category": "Trousers & Chinos",
+    "brand": "SmartStore",
+    "description": "SmartStore Midnight Blue Ankle-Length Chinos \u2014 signature tailored D2C menswear in Charcoal.",
+    "price": 2695.0,
+    "mrp": 3195.0,
+    "image_url": "https://placehold.co/400x500/1e293b/f8fafc?text=BB-TC-031",
+    "stock": 64,
+    "reorder_level": 15,
+    "warehouse": "Bengaluru-DC-03",
+    "variants": [
+      {
+        "variant_sku": "BB-TC-031-30-CHA",
+        "size": "30",
+        "color": "Charcoal",
+        "additional_price": 0.0
+      },
+      {
+        "variant_sku": "BB-TC-031-32-CHA",
+        "size": "32",
+        "color": "Charcoal",
+        "additional_price": 0.0
+      },
+      {
+        "variant_sku": "BB-TC-031-34-BLA",
+        "size": "34",
+        "color": "Black",
+        "additional_price": 0.0
+      }
+    ]
+  },
+  {
+    "sku": "BB-TC-032",
+    "name": "Sandstone Stretch Twill Travel Trousers",
+    "category": "Trousers & Chinos",
+    "brand": "SmartStore",
+    "description": "SmartStore Sandstone Stretch Twill Travel Trousers \u2014 signature tailored D2C menswear in Khaki.",
+    "price": 3295.0,
+    "mrp": 3895.0,
+    "image_url": "https://placehold.co/400x500/1e293b/f8fafc?text=BB-TC-032",
+    "stock": 104,
+    "reorder_level": 15,
+    "warehouse": "Gurugram-DC-01",
+    "variants": [
+      {
+        "variant_sku": "BB-TC-032-30-KHA",
+        "size": "30",
+        "color": "Khaki",
+        "additional_price": 0.0
+      },
+      {
+        "variant_sku": "BB-TC-032-32-KHA",
+        "size": "32",
+        "color": "Khaki",
+        "additional_price": 0.0
+      },
+      {
+        "variant_sku": "BB-TC-032-34-BLA",
+        "size": "34",
+        "color": "Black",
+        "additional_price": 0.0
+      }
+    ]
+  },
+  {
+    "sku": "BB-EN-033",
+    "name": "Indigo Jacquard Festive Nehru Jacket",
+    "category": "Ethnic & Nehru Jackets",
+    "brand": "SmartStore",
+    "description": "SmartStore Indigo Jacquard Festive Nehru Jacket \u2014 signature tailored D2C menswear in Charcoal.",
+    "price": 4995.0,
+    "mrp": 5995.0,
+    "image_url": "https://placehold.co/400x500/1e293b/f8fafc?text=BB-EN-033",
+    "stock": 103,
+    "reorder_level": 15,
+    "warehouse": "Gurugram-DC-01",
+    "variants": [
+      {
+        "variant_sku": "BB-EN-033-38-CHA",
+        "size": "38",
+        "color": "Charcoal",
+        "additional_price": 0.0
+      },
+      {
+        "variant_sku": "BB-EN-033-40-CHA",
+        "size": "40",
+        "color": "Charcoal",
+        "additional_price": 0.0
+      },
+      {
+        "variant_sku": "BB-EN-033-42-BLA",
+        "size": "42",
+        "color": "Black",
+        "additional_price": 0.0
+      }
+    ]
+  },
+  {
+    "sku": "BB-EN-034",
+    "name": "Ivory Raw Silk Embroidered Modi Jacket",
+    "category": "Ethnic & Nehru Jackets",
+    "brand": "SmartStore",
+    "description": "SmartStore Ivory Raw Silk Embroidered Modi Jacket \u2014 signature tailored D2C menswear in Ivory.",
+    "price": 5995.0,
+    "mrp": 6995.0,
+    "image_url": "https://placehold.co/400x500/1e293b/f8fafc?text=BB-EN-034",
+    "stock": 45,
+    "reorder_level": 15,
+    "warehouse": "Mumbai-DC-02",
+    "variants": [
+      {
+        "variant_sku": "BB-EN-034-38-IVO",
+        "size": "38",
+        "color": "Ivory",
+        "additional_price": 0.0
+      },
+      {
+        "variant_sku": "BB-EN-034-40-IVO",
+        "size": "40",
+        "color": "Ivory",
+        "additional_price": 0.0
+      },
+      {
+        "variant_sku": "BB-EN-034-42-BLA",
+        "size": "42",
+        "color": "Black",
+        "additional_price": 0.0
+      }
+    ]
+  },
+  {
+    "sku": "BB-EN-035",
+    "name": "Maroon Velvet Heritage Bandhgala Vest",
+    "category": "Ethnic & Nehru Jackets",
+    "brand": "SmartStore",
+    "description": "SmartStore Maroon Velvet Heritage Bandhgala Vest \u2014 signature tailored D2C menswear in Charcoal.",
+    "price": 5495.0,
+    "mrp": 6495.0,
+    "image_url": "https://placehold.co/400x500/1e293b/f8fafc?text=BB-EN-035",
+    "stock": 8,
+    "reorder_level": 15,
+    "warehouse": "Gurugram-DC-01",
+    "variants": [
+      {
+        "variant_sku": "BB-EN-035-38-CHA",
+        "size": "38",
+        "color": "Charcoal",
+        "additional_price": 0.0
+      },
+      {
+        "variant_sku": "BB-EN-035-40-CHA",
+        "size": "40",
+        "color": "Charcoal",
+        "additional_price": 0.0
+      },
+      {
+        "variant_sku": "BB-EN-035-42-BLA",
+        "size": "42",
+        "color": "Black",
+        "additional_price": 0.0
+      }
+    ]
+  },
+  {
+    "sku": "BB-EN-036",
+    "name": "Mustard Gold Textured Linen Nehru Jacket",
+    "category": "Ethnic & Nehru Jackets",
+    "brand": "SmartStore",
+    "description": "SmartStore Mustard Gold Textured Linen Nehru Jacket \u2014 signature tailored D2C menswear in Khaki.",
+    "price": 4495.0,
+    "mrp": 5495.0,
+    "image_url": "https://placehold.co/400x500/1e293b/f8fafc?text=BB-EN-036",
+    "stock": 43,
+    "reorder_level": 15,
+    "warehouse": "Bengaluru-DC-03",
+    "variants": [
+      {
+        "variant_sku": "BB-EN-036-38-KHA",
+        "size": "38",
+        "color": "Khaki",
+        "additional_price": 0.0
+      },
+      {
+        "variant_sku": "BB-EN-036-40-KHA",
+        "size": "40",
+        "color": "Khaki",
+        "additional_price": 0.0
+      },
+      {
+        "variant_sku": "BB-EN-036-42-BLA",
+        "size": "42",
+        "color": "Black",
+        "additional_price": 0.0
+      }
+    ]
+  },
+  {
+    "sku": "BB-EN-037",
+    "name": "Black Silk-Blend Asymmetric Kurta Jacket",
+    "category": "Ethnic & Nehru Jackets",
+    "brand": "SmartStore",
+    "description": "SmartStore Black Silk-Blend Asymmetric Kurta Jacket \u2014 signature tailored D2C menswear in Black.",
+    "price": 6495.0,
+    "mrp": 7995.0,
+    "image_url": "https://placehold.co/400x500/1e293b/f8fafc?text=BB-EN-037",
+    "stock": 56,
+    "reorder_level": 15,
+    "warehouse": "Bengaluru-DC-03",
+    "variants": [
+      {
+        "variant_sku": "BB-EN-037-38-BLA",
+        "size": "38",
+        "color": "Black",
+        "additional_price": 0.0
+      },
+      {
+        "variant_sku": "BB-EN-037-40-BLA",
+        "size": "40",
+        "color": "Black",
+        "additional_price": 0.0
+      },
+      {
+        "variant_sku": "BB-EN-037-42-NAV",
+        "size": "42",
+        "color": "Navy",
+        "additional_price": 0.0
+      }
+    ]
+  },
+  {
+    "sku": "BB-EN-038",
+    "name": "Teal Blue Woven Paisley Nehru Jacket",
+    "category": "Ethnic & Nehru Jackets",
+    "brand": "SmartStore",
+    "description": "SmartStore Teal Blue Woven Paisley Nehru Jacket \u2014 signature tailored D2C menswear in White.",
+    "price": 4795.0,
+    "mrp": 5795.0,
+    "image_url": "https://placehold.co/400x500/1e293b/f8fafc?text=BB-EN-038",
+    "stock": 79,
+    "reorder_level": 15,
+    "warehouse": "Bengaluru-DC-03",
+    "variants": [
+      {
+        "variant_sku": "BB-EN-038-38-WHI",
+        "size": "38",
+        "color": "White",
+        "additional_price": 0.0
+      },
+      {
+        "variant_sku": "BB-EN-038-40-WHI",
+        "size": "40",
+        "color": "White",
+        "additional_price": 0.0
+      },
+      {
+        "variant_sku": "BB-EN-038-42-BLA",
+        "size": "42",
+        "color": "Black",
+        "additional_price": 0.0
+      }
+    ]
+  },
+  {
+    "sku": "BB-EN-039",
+    "name": "Classic Beige Khadi Cotton Nehru Vest",
+    "category": "Ethnic & Nehru Jackets",
+    "brand": "SmartStore",
+    "description": "SmartStore Classic Beige Khadi Cotton Nehru Vest \u2014 signature tailored D2C menswear in Black.",
+    "price": 3995.0,
+    "mrp": 4795.0,
+    "image_url": "https://placehold.co/400x500/1e293b/f8fafc?text=BB-EN-039",
+    "stock": 74,
+    "reorder_level": 15,
+    "warehouse": "Mumbai-DC-02",
+    "variants": [
+      {
+        "variant_sku": "BB-EN-039-38-BLA",
+        "size": "38",
+        "color": "Black",
+        "additional_price": 0.0
+      },
+      {
+        "variant_sku": "BB-EN-039-40-BLA",
+        "size": "40",
+        "color": "Black",
+        "additional_price": 0.0
+      },
+      {
+        "variant_sku": "BB-EN-039-42-NAV",
+        "size": "42",
+        "color": "Navy",
+        "additional_price": 0.0
+      }
+    ]
+  },
+  {
+    "sku": "BB-EN-040",
+    "name": "Emerald Green Wedding Bandhgala Jacket",
+    "category": "Ethnic & Nehru Jackets",
+    "brand": "SmartStore",
+    "description": "SmartStore Emerald Green Wedding Bandhgala Jacket \u2014 signature tailored D2C menswear in Black.",
+    "price": 6995.0,
+    "mrp": 8495.0,
+    "image_url": "https://placehold.co/400x500/1e293b/f8fafc?text=BB-EN-040",
+    "stock": 33,
+    "reorder_level": 15,
+    "warehouse": "Bengaluru-DC-03",
+    "variants": [
+      {
+        "variant_sku": "BB-EN-040-38-BLA",
+        "size": "38",
+        "color": "Black",
+        "additional_price": 0.0
+      },
+      {
+        "variant_sku": "BB-EN-040-40-BLA",
+        "size": "40",
+        "color": "Black",
+        "additional_price": 0.0
+      },
+      {
+        "variant_sku": "BB-EN-040-42-NAV",
+        "size": "42",
+        "color": "Navy",
+        "additional_price": 0.0
+      }
+    ]
+  },
+  {
+    "sku": "BB-CP-041",
+    "name": "Navy Pique Mercerized Cotton Polo",
+    "category": "Casuals & Polos",
+    "brand": "SmartStore",
+    "description": "SmartStore Navy Pique Mercerized Cotton Polo \u2014 signature tailored D2C menswear in Navy.",
+    "price": 1995.0,
+    "mrp": 2395.0,
+    "image_url": "https://placehold.co/400x500/1e293b/f8fafc?text=BB-CP-041",
+    "stock": 87,
+    "reorder_level": 15,
+    "warehouse": "Mumbai-DC-02",
+    "variants": [
+      {
+        "variant_sku": "BB-CP-041-S-NAV",
+        "size": "S",
+        "color": "Navy",
+        "additional_price": 0.0
+      },
+      {
+        "variant_sku": "BB-CP-041-M-NAV",
+        "size": "M",
+        "color": "Navy",
+        "additional_price": 0.0
+      },
+      {
+        "variant_sku": "BB-CP-041-L-BLA",
+        "size": "L",
+        "color": "Black",
+        "additional_price": 0.0
+      }
+    ]
+  },
+  {
+    "sku": "BB-CP-042",
+    "name": "White Tipped Collar Slim Polo T-Shirt",
+    "category": "Casuals & Polos",
+    "brand": "SmartStore",
+    "description": "SmartStore White Tipped Collar Slim Polo T-Shirt \u2014 signature tailored D2C menswear in White.",
+    "price": 1895.0,
+    "mrp": 2295.0,
+    "image_url": "https://placehold.co/400x500/1e293b/f8fafc?text=BB-CP-042",
+    "stock": 8,
+    "reorder_level": 15,
+    "warehouse": "Mumbai-DC-02",
+    "variants": [
+      {
+        "variant_sku": "BB-CP-042-S-WHI",
+        "size": "S",
+        "color": "White",
+        "additional_price": 0.0
+      },
+      {
+        "variant_sku": "BB-CP-042-M-WHI",
+        "size": "M",
+        "color": "White",
+        "additional_price": 0.0
+      },
+      {
+        "variant_sku": "BB-CP-042-L-BLA",
+        "size": "L",
+        "color": "Black",
+        "additional_price": 0.0
+      }
+    ]
+  },
+  {
+    "sku": "BB-CP-043",
+    "name": "Wine Red Knit Structured Polo",
+    "category": "Casuals & Polos",
+    "brand": "SmartStore",
+    "description": "SmartStore Wine Red Knit Structured Polo \u2014 signature tailored D2C menswear in Black.",
+    "price": 2195.0,
+    "mrp": 2595.0,
+    "image_url": "https://placehold.co/400x500/1e293b/f8fafc?text=BB-CP-043",
+    "stock": 62,
+    "reorder_level": 15,
+    "warehouse": "Gurugram-DC-01",
+    "variants": [
+      {
+        "variant_sku": "BB-CP-043-S-BLA",
+        "size": "S",
+        "color": "Black",
+        "additional_price": 0.0
+      },
+      {
+        "variant_sku": "BB-CP-043-M-BLA",
+        "size": "M",
+        "color": "Black",
+        "additional_price": 0.0
+      },
+      {
+        "variant_sku": "BB-CP-043-L-NAV",
+        "size": "L",
+        "color": "Navy",
+        "additional_price": 0.0
+      }
+    ]
+  },
+  {
+    "sku": "BB-CP-044",
+    "name": "Olive Crew-Neck Supima Cotton Tee",
+    "category": "Casuals & Polos",
+    "brand": "SmartStore",
+    "description": "SmartStore Olive Crew-Neck Supima Cotton Tee \u2014 signature tailored D2C menswear in Olive.",
+    "price": 1495.0,
+    "mrp": 1795.0,
+    "image_url": "https://placehold.co/400x500/1e293b/f8fafc?text=BB-CP-044",
+    "stock": 81,
+    "reorder_level": 15,
+    "warehouse": "Gurugram-DC-01",
+    "variants": [
+      {
+        "variant_sku": "BB-CP-044-S-OLI",
+        "size": "S",
+        "color": "Olive",
+        "additional_price": 0.0
+      },
+      {
+        "variant_sku": "BB-CP-044-M-OLI",
+        "size": "M",
+        "color": "Olive",
+        "additional_price": 0.0
+      },
+      {
+        "variant_sku": "BB-CP-044-L-BLA",
+        "size": "L",
+        "color": "Black",
+        "additional_price": 0.0
+      }
+    ]
+  },
+  {
+    "sku": "BB-CP-045",
+    "name": "Black Ribbed Half-Zip Polo Sweater",
+    "category": "Casuals & Polos",
+    "brand": "SmartStore",
+    "description": "SmartStore Black Ribbed Half-Zip Polo Sweater \u2014 signature tailored D2C menswear in Black.",
+    "price": 2995.0,
+    "mrp": 3495.0,
+    "image_url": "https://placehold.co/400x500/1e293b/f8fafc?text=BB-CP-045",
+    "stock": 22,
+    "reorder_level": 15,
+    "warehouse": "Gurugram-DC-01",
+    "variants": [
+      {
+        "variant_sku": "BB-CP-045-S-BLA",
+        "size": "S",
+        "color": "Black",
+        "additional_price": 0.0
+      },
+      {
+        "variant_sku": "BB-CP-045-M-BLA",
+        "size": "M",
+        "color": "Black",
+        "additional_price": 0.0
+      },
+      {
+        "variant_sku": "BB-CP-045-L-NAV",
+        "size": "L",
+        "color": "Navy",
+        "additional_price": 0.0
+      }
+    ]
+  },
+  {
+    "sku": "BB-CP-046",
+    "name": "Sky Blue Chambray Casual Denim Shirt",
+    "category": "Casuals & Polos",
+    "brand": "SmartStore",
+    "description": "SmartStore Sky Blue Chambray Casual Denim Shirt \u2014 signature tailored D2C menswear in Sky Blue.",
+    "price": 2795.0,
+    "mrp": 3295.0,
+    "image_url": "https://placehold.co/400x500/1e293b/f8fafc?text=BB-CP-046",
+    "stock": 96,
+    "reorder_level": 15,
+    "warehouse": "Bengaluru-DC-03",
+    "variants": [
+      {
+        "variant_sku": "BB-CP-046-S-SKY",
+        "size": "S",
+        "color": "Sky Blue",
+        "additional_price": 0.0
+      },
+      {
+        "variant_sku": "BB-CP-046-M-SKY",
+        "size": "M",
+        "color": "Sky Blue",
+        "additional_price": 0.0
+      },
+      {
+        "variant_sku": "BB-CP-046-L-BLA",
+        "size": "L",
+        "color": "Black",
+        "additional_price": 0.0
+      }
+    ]
+  },
+  {
+    "sku": "BB-CP-047",
+    "name": "Charcoal Indigo Slim Stretch Jeans",
+    "category": "Casuals & Polos",
+    "brand": "SmartStore",
+    "description": "SmartStore Charcoal Indigo Slim Stretch Jeans \u2014 signature tailored D2C menswear in Charcoal.",
+    "price": 3295.0,
+    "mrp": 3995.0,
+    "image_url": "https://placehold.co/400x500/1e293b/f8fafc?text=BB-CP-047",
+    "stock": 70,
+    "reorder_level": 15,
+    "warehouse": "Gurugram-DC-01",
+    "variants": [
+      {
+        "variant_sku": "BB-CP-047-S-CHA",
+        "size": "S",
+        "color": "Charcoal",
+        "additional_price": 0.0
+      },
+      {
+        "variant_sku": "BB-CP-047-M-CHA",
+        "size": "M",
+        "color": "Charcoal",
+        "additional_price": 0.0
+      },
+      {
+        "variant_sku": "BB-CP-047-L-BLA",
+        "size": "L",
+        "color": "Black",
+        "additional_price": 0.0
+      }
+    ]
+  },
+  {
+    "sku": "BB-CP-048",
+    "name": "Mid-Wash Tapered Selvedge Denim",
+    "category": "Casuals & Polos",
+    "brand": "SmartStore",
+    "description": "SmartStore Mid-Wash Tapered Selvedge Denim \u2014 signature tailored D2C menswear in White.",
+    "price": 3495.0,
+    "mrp": 4195.0,
+    "image_url": "https://placehold.co/400x500/1e293b/f8fafc?text=BB-CP-048",
+    "stock": 65,
+    "reorder_level": 15,
+    "warehouse": "Bengaluru-DC-03",
+    "variants": [
+      {
+        "variant_sku": "BB-CP-048-S-WHI",
+        "size": "S",
+        "color": "White",
+        "additional_price": 0.0
+      },
+      {
+        "variant_sku": "BB-CP-048-M-WHI",
+        "size": "M",
+        "color": "White",
+        "additional_price": 0.0
+      },
+      {
+        "variant_sku": "BB-CP-048-L-BLA",
+        "size": "L",
+        "color": "Black",
+        "additional_price": 0.0
+      }
+    ]
+  },
+  {
+    "sku": "BB-CP-049",
+    "name": "Heather Grey Cashmere-Feel Pullover",
+    "category": "Casuals & Polos",
+    "brand": "SmartStore",
+    "description": "SmartStore Heather Grey Cashmere-Feel Pullover \u2014 signature tailored D2C menswear in Khaki.",
+    "price": 3695.0,
+    "mrp": 4495.0,
+    "image_url": "https://placehold.co/400x500/1e293b/f8fafc?text=BB-CP-049",
+    "stock": 9,
+    "reorder_level": 15,
+    "warehouse": "Mumbai-DC-02",
+    "variants": [
+      {
+        "variant_sku": "BB-CP-049-S-KHA",
+        "size": "S",
+        "color": "Khaki",
+        "additional_price": 0.0
+      },
+      {
+        "variant_sku": "BB-CP-049-M-KHA",
+        "size": "M",
+        "color": "Khaki",
+        "additional_price": 0.0
+      },
+      {
+        "variant_sku": "BB-CP-049-L-BLA",
+        "size": "L",
+        "color": "Black",
+        "additional_price": 0.0
+      }
+    ]
+  },
+  {
+    "sku": "BB-CP-050",
+    "name": "Navy Quilted Lightweight Bomber Jacket",
+    "category": "Casuals & Polos",
+    "brand": "SmartStore",
+    "description": "SmartStore Navy Quilted Lightweight Bomber Jacket \u2014 signature tailored D2C menswear in Navy.",
+    "price": 4995.0,
+    "mrp": 5995.0,
+    "image_url": "https://placehold.co/400x500/1e293b/f8fafc?text=BB-CP-050",
+    "stock": 86,
+    "reorder_level": 15,
+    "warehouse": "Bengaluru-DC-03",
+    "variants": [
+      {
+        "variant_sku": "BB-CP-050-S-NAV",
+        "size": "S",
+        "color": "Navy",
+        "additional_price": 0.0
+      },
+      {
+        "variant_sku": "BB-CP-050-M-NAV",
+        "size": "M",
+        "color": "Navy",
+        "additional_price": 0.0
+      },
+      {
+        "variant_sku": "BB-CP-050-L-BLA",
+        "size": "L",
+        "color": "Black",
+        "additional_price": 0.0
+      }
+    ]
+  },
+  {
+    "sku": "BB-AC-051",
+    "name": "SmartStore Reversible Italian Leather Belt",
+    "category": "Accessories",
+    "brand": "SmartStore",
+    "description": "SmartStore SmartStore Reversible Italian Leather Belt \u2014 signature tailored D2C menswear in Black.",
+    "price": 1795.0,
+    "mrp": 2195.0,
+    "image_url": "https://placehold.co/400x500/1e293b/f8fafc?text=BB-AC-051",
+    "stock": 108,
+    "reorder_level": 15,
+    "warehouse": "Bengaluru-DC-03",
+    "variants": [
+      {
+        "variant_sku": "BB-AC-051-OS-BLA",
+        "size": "OS",
+        "color": "Black",
+        "additional_price": 0.0
+      }
+    ]
+  },
+  {
+    "sku": "BB-AC-052",
+    "name": "Midnight Silk Micro-Dot Formal Tie",
+    "category": "Accessories",
+    "brand": "SmartStore",
+    "description": "SmartStore Midnight Silk Micro-Dot Formal Tie \u2014 signature tailored D2C menswear in Charcoal.",
+    "price": 1295.0,
+    "mrp": 1595.0,
+    "image_url": "https://placehold.co/400x500/1e293b/f8fafc?text=BB-AC-052",
+    "stock": 84,
+    "reorder_level": 15,
+    "warehouse": "Bengaluru-DC-03",
+    "variants": [
+      {
+        "variant_sku": "BB-AC-052-OS-CHA",
+        "size": "OS",
+        "color": "Charcoal",
+        "additional_price": 0.0
+      }
+    ]
+  },
+  {
+    "sku": "BB-AC-053",
+    "name": "Burgundy Paisley Pure Silk Pocket Square",
+    "category": "Accessories",
+    "brand": "SmartStore",
+    "description": "SmartStore Burgundy Paisley Pure Silk Pocket Square \u2014 signature tailored D2C menswear in Burgundy.",
+    "price": 795.0,
+    "mrp": 995.0,
+    "image_url": "https://placehold.co/400x500/1e293b/f8fafc?text=BB-AC-053",
+    "stock": 59,
+    "reorder_level": 15,
+    "warehouse": "Mumbai-DC-02",
+    "variants": [
+      {
+        "variant_sku": "BB-AC-053-OS-BUR",
+        "size": "OS",
+        "color": "Burgundy",
+        "additional_price": 0.0
+      }
+    ]
+  },
+  {
+    "sku": "BB-AC-054",
+    "name": "Cognac Tan Goodyear-Welted Oxford Shoes",
+    "category": "Accessories",
+    "brand": "SmartStore",
+    "description": "SmartStore Cognac Tan Goodyear-Welted Oxford Shoes \u2014 signature tailored D2C menswear in Black.",
+    "price": 5995.0,
+    "mrp": 6995.0,
+    "image_url": "https://placehold.co/400x500/1e293b/f8fafc?text=BB-AC-054",
+    "stock": 71,
+    "reorder_level": 15,
+    "warehouse": "Mumbai-DC-02",
+    "variants": [
+      {
+        "variant_sku": "BB-AC-054-OS-BLA",
+        "size": "OS",
+        "color": "Black",
+        "additional_price": 0.0
+      }
+    ]
+  },
+  {
+    "sku": "BB-AC-055",
+    "name": "Jet Black Patent Leather Derby Shoes",
+    "category": "Accessories",
+    "brand": "SmartStore",
+    "description": "SmartStore Jet Black Patent Leather Derby Shoes \u2014 signature tailored D2C menswear in Black.",
+    "price": 5495.0,
+    "mrp": 6495.0,
+    "image_url": "https://placehold.co/400x500/1e293b/f8fafc?text=BB-AC-055",
+    "stock": 16,
+    "reorder_level": 15,
+    "warehouse": "Bengaluru-DC-03",
+    "variants": [
+      {
+        "variant_sku": "BB-AC-055-OS-BLA",
+        "size": "OS",
+        "color": "Black",
+        "additional_price": 0.0
+      }
+    ]
+  },
+  {
+    "sku": "BB-AC-056",
+    "name": "Brushed Silver Geometric Cufflinks Set",
+    "category": "Accessories",
+    "brand": "SmartStore",
+    "description": "SmartStore Brushed Silver Geometric Cufflinks Set \u2014 signature tailored D2C menswear in Khaki.",
+    "price": 1495.0,
+    "mrp": 1895.0,
+    "image_url": "https://placehold.co/400x500/1e293b/f8fafc?text=BB-AC-056",
+    "stock": 4,
+    "reorder_level": 15,
+    "warehouse": "Gurugram-DC-01",
+    "variants": [
+      {
+        "variant_sku": "BB-AC-056-OS-KHA",
+        "size": "OS",
+        "color": "Khaki",
+        "additional_price": 0.0
+      }
+    ]
+  },
+  {
+    "sku": "BB-AC-057",
+    "name": "Classic Navy Jacquard Silk Tie & Square Box",
+    "category": "Accessories",
+    "brand": "SmartStore",
+    "description": "SmartStore Classic Navy Jacquard Silk Tie & Square Box \u2014 signature tailored D2C menswear in Navy.",
+    "price": 1995.0,
+    "mrp": 2495.0,
+    "image_url": "https://placehold.co/400x500/1e293b/f8fafc?text=BB-AC-057",
+    "stock": 96,
+    "reorder_level": 15,
+    "warehouse": "Bengaluru-DC-03",
+    "variants": [
+      {
+        "variant_sku": "BB-AC-057-OS-NAV",
+        "size": "OS",
+        "color": "Navy",
+        "additional_price": 0.0
+      }
+    ]
+  },
+  {
+    "sku": "BB-AC-058",
+    "name": "Tan Leather Textured Cardholder Wallet",
+    "category": "Accessories",
+    "brand": "SmartStore",
+    "description": "SmartStore Tan Leather Textured Cardholder Wallet \u2014 signature tailored D2C menswear in Khaki.",
+    "price": 1595.0,
+    "mrp": 1995.0,
+    "image_url": "https://placehold.co/400x500/1e293b/f8fafc?text=BB-AC-058",
+    "stock": 80,
+    "reorder_level": 15,
+    "warehouse": "Gurugram-DC-01",
+    "variants": [
+      {
+        "variant_sku": "BB-AC-058-OS-KHA",
+        "size": "OS",
+        "color": "Khaki",
+        "additional_price": 0.0
+      }
+    ]
+  },
+  {
+    "sku": "BB-AC-059",
+    "name": "Charcoal Mercerized Cotton Dress Socks 3-Pack",
+    "category": "Accessories",
+    "brand": "SmartStore",
+    "description": "SmartStore Charcoal Mercerized Cotton Dress Socks 3-Pack \u2014 signature tailored D2C menswear in Charcoal.",
+    "price": 695.0,
+    "mrp": 895.0,
+    "image_url": "https://placehold.co/400x500/1e293b/f8fafc?text=BB-AC-059",
+    "stock": 35,
+    "reorder_level": 15,
+    "warehouse": "Gurugram-DC-01",
+    "variants": [
+      {
+        "variant_sku": "BB-AC-059-OS-CHA",
+        "size": "OS",
+        "color": "Charcoal",
+        "additional_price": 0.0
+      }
+    ]
+  },
+  {
+    "sku": "BB-AC-060",
+    "name": "Espresso Suede Penny Loafers",
+    "category": "Accessories",
+    "brand": "SmartStore",
+    "description": "SmartStore Espresso Suede Penny Loafers \u2014 signature tailored D2C menswear in Khaki.",
+    "price": 4995.0,
+    "mrp": 5995.0,
+    "image_url": "https://placehold.co/400x500/1e293b/f8fafc?text=BB-AC-060",
+    "stock": 85,
+    "reorder_level": 15,
+    "warehouse": "Gurugram-DC-01",
+    "variants": [
+      {
+        "variant_sku": "BB-AC-060-OS-KHA",
+        "size": "OS",
+        "color": "Khaki",
+        "additional_price": 0.0
+      }
+    ]
+  }
+]

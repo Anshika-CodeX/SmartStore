@@ -1,0 +1,22 @@
+services:
+  backend:
+    build: .
+    ports:
+      - "8000:8000"
+    environment:
+      - DATABASE_URL=sqlite:///./smartstore_admin.db
+      - JWT_SECRET=dev-secret-change-me-in-production-32bytes
+      - GEMINI_API_KEY=${GEMINI_API_KEY:-}
+    command: uvicorn app.main:app --app-dir backend --host 0.0.0.0 --port 8000
+
+  mcp-server:
+    build: .
+    ports:
+      - "8001:8001"
+    environment:
+      - BACKEND_BASE_URL=http://backend:8000
+      - JWT_SECRET=dev-secret-change-me-in-production-32bytes
+      - MCP_PORT=8001
+    depends_on:
+      - backend
+    command: python mcp-server/server.py --transport http

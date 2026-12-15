@@ -1,0 +1,32 @@
+services:
+  - type: web
+    name: smartstore-admin-backend
+    runtime: python
+    plan: free
+    buildCommand: pip install -r backend/requirements.txt
+    startCommand: uvicorn app.main:app --app-dir backend --host 0.0.0.0 --port $PORT
+    healthCheckPath: /health
+    envVars:
+      - key: DATABASE_URL
+        value: sqlite:///./smartstore_admin.db
+      - key: JWT_SECRET
+        generateValue: true
+      - key: GEMINI_API_KEY
+        sync: false
+      - key: CORS_ORIGINS
+        value: "*"
+
+  - type: web
+    name: smartstore-mcp-server
+    runtime: python
+    plan: free
+    buildCommand: pip install -r mcp-server/requirements.txt
+    startCommand: python mcp-server/server.py --transport http
+    healthCheckPath: /health
+    envVars:
+      - key: BACKEND_BASE_URL
+        value: https://smartstore-admin-backend.onrender.com
+      - key: JWT_SECRET
+        sync: false
+      - key: MCP_PORT
+        value: "10000"

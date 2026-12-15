@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.venv/
+venv/
+env/
+
+# Databases & local env
+.env
+*.db
+*.sqlite
+*.sqlite3
+
+# Node / Frontend
+node_modules/
+frontend/dist/
+frontend/.vite/
+npm-debug.log*
+
+# Generated outputs
+shopify_products_import.csv
+agentic_manifest.json
+.pytest_cache/
+.DS_Store
+Thumbs.db

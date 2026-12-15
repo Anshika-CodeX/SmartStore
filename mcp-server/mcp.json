@@ -1,0 +1,20 @@
+{
+  "mcpServers": {
+    "smartstore-local-stdio": {
+      "command": "python",
+      "args": ["mcp-server/server.py", "--transport", "stdio"],
+      "env": {
+        "BACKEND_BASE_URL": "http://localhost:8000",
+        "MCP_AGENT_CLIENT_ID": "agt_smartstore_demo",
+        "MCP_AGENT_API_KEY": "ss_demo_agent_key_2026"
+      }
+    },
+    "smartstore-remote-http": {
+      "transport": "streamable-http",
+      "url": "http://localhost:8001/mcp",
+      "headers": {
+        "Authorization": "Bearer <EXCHANGE_VIA_POST_/api/agent/login>"
+      }
+    }
+  }
+}

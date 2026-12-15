@@ -1,0 +1,96 @@
+-- Reference SQL schema (also auto-created/migrated via SQLAlchemy in backend/app/database.py)
+CREATE TABLE IF NOT EXISTS roles (
+    id INTEGER PRIMARY KEY AUTOINCREMENT,
+    name VARCHAR(50) UNIQUE NOT NULL,
+    description VARCHAR(255)
+);
+
+CREATE TABLE IF NOT EXISTS users (
+    id INTEGER PRIMARY KEY AUTOINCREMENT,
+    email VARCHAR(255) UNIQUE NOT NULL,
+    full_name VARCHAR(120) NOT NULL,
+    password_hash VARCHAR(255) NOT NULL,
+    role_id INTEGER NOT NULL REFERENCES roles(id),
+    is_active BOOLEAN DEFAULT 1,
+    created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP
+);
+
+CREATE TABLE IF NOT EXISTS products (
+    id INTEGER PRIMARY KEY AUTOINCREMENT,
+    sku VARCHAR(64) UNIQUE NOT NULL,
+    name VARCHAR(255) NOT NULL,
+    category VARCHAR(100) NOT NULL,
+    brand VARCHAR(100) DEFAULT 'SmartStore',
+    description TEXT DEFAULT '',
+    price FLOAT NOT NULL,
+    mrp FLOAT NOT NULL,
+    image_url VARCHAR(500) DEFAULT '',
+    is_active BOOLEAN DEFAULT 1,
+    created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP,
+    updated_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP
+);
+
+CREATE TABLE IF NOT EXISTS variants (
+    id INTEGER PRIMARY KEY AUTOINCREMENT,
+    product_id INTEGER NOT NULL REFERENCES products(id) ON DELETE CASCADE,
+    variant_sku VARCHAR(80) UNIQUE NOT NULL,
+    size VARCHAR(30) NOT NULL,
+    color VARCHAR(50) NOT NULL,
+    additional_price FLOAT DEFAULT 0.0
+);
+
+CREATE TABLE IF NOT EXISTS inventory (
+    id INTEGER PRIMARY KEY AUTOINCREMENT,
+    product_id INTEGER UNIQUE NOT NULL REFERENCES products(id) ON DELETE CASCADE,
+    sku VARCHAR(64) UNIQUE NOT NULL,
+    quantity INTEGER NOT NULL DEFAULT 0,
+    reorder_level INTEGER NOT NULL DEFAULT 15,
+    warehouse VARCHAR(100) DEFAULT 'Gurugram-DC-01',
+    updated_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP
+);
+
+CREATE TABLE IF NOT EXISTS sales (
+    id INTEGER PRIMARY KEY AUTOINCREMENT,
+    order_id VARCHAR(64) NOT NULL,
+    product_id INTEGER NOT NULL REFERENCES products(id),
+    sku VARCHAR(64) NOT NULL,
+    quantity INTEGER NOT NULL,
+    unit_price FLOAT NOT NULL,
+    total_amount FLOAT NOT NULL,
+    channel VARCHAR(50) DEFAULT 'D2C-Web',
+    region VARCHAR(80) DEFAULT 'Delhi NCR',
+    sold_at TIMESTAMP NOT NULL
+);
+
+CREATE TABLE IF NOT EXISTS agents (
+    id INTEGER PRIMARY KEY AUTOINCREMENT,
+    name VARCHAR(120) NOT NULL,
+    client_id VARCHAR(80) UNIQUE NOT NULL,
+    api_key_hash VARCHAR(255) NOT NULL,
+    scopes VARCHAR(500) NOT NULL,
+    rate_limit_per_min INTEGER DEFAULT 60,
+    is_active BOOLEAN DEFAULT 1,
+    created_by INTEGER REFERENCES users(id),
+    created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP,
+    last_used_at TIMESTAMP
+);
+
+CREATE TABLE IF NOT EXISTS saved_dashboards (
+    id INTEGER PRIMARY KEY AUTOINCREMENT,
+    title VARCHAR(150) NOT NULL,
+    prompt_text VARCHAR(500) NOT NULL,
+    chart_spec_json TEXT NOT NULL,
+    created_by INTEGER REFERENCES users(id),
+    created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP
+);
+
+CREATE TABLE IF NOT EXISTS audit_log (
+    id INTEGER PRIMARY KEY AUTOINCREMENT,
+    actor_type VARCHAR(20) NOT NULL,
+    actor_id VARCHAR(120) NOT NULL,
+    action VARCHAR(100) NOT NULL,
+    resource VARCHAR(120) NOT NULL,
+    status VARCHAR(30) NOT NULL,
+    details TEXT DEFAULT '',
+    created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP
+);
